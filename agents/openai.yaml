@@ -1,4 +1,4 @@
 interface:
-  display_name: "宣传片导演版 V6.3 · 品牌与剪辑检查"
-  short_description: "核对品牌原件和露出位置，按商家原话编排声画与配乐，检查口播及镜头复用"
+  display_name: "阿良 · AI 宣传片导演"
+  short_description: "根据商家需求选镜头、排分镜、配音乐，试剪宣传片并核对品牌、口播和重复镜头"
   default_prompt: "用 $promo-director 先读我的原话，区分服务、交付范围和观众目标，再根据素材判断拍法。先检查依据、使用许可和当前工具，解释最重要的选择，按我委托的范围执行到相应停点。"
