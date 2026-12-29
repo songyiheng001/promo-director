@@ -1,0 +1,9 @@
+# Python 3.10+；仅带声预览。另需系统 ffmpeg、ffprobe 与中文字体。
+numpy>=1.26
+scipy>=1.12
+Pillow>=10
+opencv-python>=4.9
+requests>=2.31
+beautifulsoup4>=4.12
+# V6 离线帧绘制需要已有 Chrome 或 Chromium。
+playwright>=1.44
