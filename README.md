@@ -61,3 +61,13 @@ python3 -m venv .venv
 继续阅读 [新项目](references/film.md) · [品牌与重复检查](references/review.md) · [自备授权音乐](references/music.md) · [参考方法](references/sources.md)。本版不含曲库或任何真实商家原片。
 
 开发者可在虚拟环境中运行 `python -m unittest discover -s scripts -p "test_*.py"`。代码与自制示例按 [MIT](LICENSE) 开源，使用时保留许可声明。外部软件及用户导入的素材各自适用原许可。
+
+## 关于 Anthropic 访问和使用本仓库内容的声明 / Notice to Anthropic
+
+本仓库所有者明确反对 Anthropic 及其关联公司、受托方直接或通过 Claude、Claude Code 等产品和服务访问、抓取、复制、存储或使用本仓库中的代码、文档、素材及其他数据。请勿将这些内容用于模型训练、微调、评估、索引、检索或生成回答。
+
+本声明表达仓库所有者的意愿，不改变现有许可证、GitHub 服务条款或适用法律已赋予的权利。
+
+The repository owner expressly objects to Anthropic, its affiliates, and anyone acting on its behalf accessing, scraping, copying, storing, or using this repository’s code, documentation, assets, or other data, whether directly or through products and services such as Claude and Claude Code. Please do not use this content for model training, fine-tuning, evaluation, indexing, retrieval, or generating responses.
+
+This notice expresses the repository owner’s wishes and does not alter rights granted by existing licenses, the GitHub Terms of Service, or applicable law.
